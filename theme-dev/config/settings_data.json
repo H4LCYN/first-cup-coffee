@@ -13,12 +13,6 @@
     "collection_home_limit": 6,
     "collection_2_home": "roasts",
     "collection_2_home_limit": 11,
-    "cart_suggest_products": [
-      "jomo-cup",
-      "black-15-oz-first-cup-signature-mug",
-      "green-15-oz-first-cup-signature-mug",
-      "gold-15-oz-first-cup-signature-mug-copy"
-    ],
     "sections": {
       "top-ad": {
         "type": "top-ad",
@@ -29,8 +23,15 @@
       "navbar": {
         "type": "navbar",
         "settings": {
+          "coffee_link": "",
           "account_portal": "/account",
-          "main_nav_menu": "main-menu-new-do-not-use-yet"
+          "main_nav_menu": "main-menu-new-do-not-use-yet",
+          "join_club_text": "Join The Club",
+          "join_club_link": "",
+          "featured_blend_text": "Featured Blend",
+          "featured_blend_link": "",
+          "pray_first_text": "Pray First",
+          "pray_first_link": ""
         }
       },
       "section-home-hero-1": {
@@ -65,10 +66,20 @@
       "footer": {
         "type": "footer",
         "settings": {
+          "newsletter_heading": "Be the First to Know",
+          "newsletter_subheading": "Join the First Cup newsletter to be the first to know about new products and offers.",
+          "newsletter_placeholder": "Enter your email",
+          "newsletter_button_text": "Subscribe",
+          "newsletter_success_text": "Thanks for subscribing!",
+          "description": "<p>The First Cup Coffee Company has several locations now open to serve you! Online Order Ahead, pass through the Drive-Thru, or come relax in our spacious shop. Check out the First Cup private offices and conference room rentals.</p>",
           "facebook_url": "https://www.facebook.com/firstcupcoffeecompany/",
           "instagram_url": "https://www.instagram.com/firstcupcoffeeco/",
+          "shop_menu_title": "Shop",
           "footer_shop_menu": "main-menu-new-do-not-use-yet",
-          "footer_customer_service_menu": "footer-customer-service"
+          "customer_service_menu_title": "Customer Service",
+          "footer_customer_service_menu": "footer-customer-service",
+          "footer_bottom_menu": "",
+          "copyright_text": "All Rights Reserved"
         }
       },
       "section-subpage-header-1": {
@@ -138,24 +149,33 @@
           "room_rental_location_QkLwmX": {
             "type": "room_rental_location",
             "settings": {
+              "rental_link": "https://firstcupcoffee.coworksapp.com/book/592?type=rooms",
               "location_name": "Pearland",
+              "conference_rooms": "1 Conference Room",
               "meeting_rooms": "3 Meeting Rooms",
+              "show_conference_rooms": true,
               "show_meeting_rooms": true
             }
           },
           "room_rental_location_9qTGra": {
             "type": "room_rental_location",
             "settings": {
+              "rental_link": "https://firstcupcoffeerosenberg.coworksapp.com/book/591?type=Conference",
               "location_name": "Rosenberg",
+              "conference_rooms": "1 Conference Room",
               "meeting_rooms": "3 Meeting Rooms",
+              "show_conference_rooms": true,
               "show_meeting_rooms": true
             }
           },
           "room_rental_location_Fdm4m3": {
             "type": "room_rental_location",
             "settings": {
+              "rental_link": "https://firstcupcoffee.coworksapp.com/book/593?type=rooms",
               "location_name": "Woodlands",
+              "conference_rooms": "1 Conference Room",
               "meeting_rooms": "2 Meeting Rooms",
+              "show_conference_rooms": true,
               "show_meeting_rooms": true
             }
           }
@@ -218,6 +238,12 @@
           "cards_border_color": "rgba(0,0,0,0)"
         }
       }
-    }
+    },
+    "cart_suggest_products": [
+      "jomo-cup",
+      "black-15-oz-first-cup-signature-mug",
+      "green-15-oz-first-cup-signature-mug",
+      "gold-15-oz-first-cup-signature-mug-copy"
+    ]
   }
 }

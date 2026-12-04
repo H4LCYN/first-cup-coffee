@@ -9,7 +9,7 @@ export PATH="$HOME/.nvm/versions/node/v22.22.2/bin:$PATH"
 STORE=first-cup-coffee-co.myshopify.com
 case "${1:-}" in
   dev)  THEME_ID=159869010142; LIVE_FLAG="" ;;
-  live) THEME_ID=160769573086; LIVE_FLAG="--allow-live" ;;
+  live) THEME_ID=160822984926; LIVE_FLAG="--allow-live" ;;
   *) echo "usage: $0 dev|live"; exit 1 ;;
 esac
 REPO="$(cd "$(dirname "$0")/../.." && pwd)"
